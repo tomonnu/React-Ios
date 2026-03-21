@@ -5,7 +5,6 @@
  * @format
  */
 
-import { NewAppScreen } from '@react-native/new-app-screen';
 import { TopScreen } from './src/screens/TopScreen';
 import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
 import {
@@ -25,8 +24,6 @@ function App() {
 }
 
 function AppContent() {
-  const safeAreaInsets = useSafeAreaInsets();
-
   return (
     <View style={styles.container}>
       <TopScreen
